@@ -266,7 +266,7 @@ function renderScoreboard(container, groupId) {
     const s = state.settings;
     const isFinals = groupId === 'Finals';
     const teams = aggregateTeams(state.groupsData[groupId], isFinals ? 16 : 12);
-    const titleText = isFinals ? 'RESULTADOS FINALES' : `RESULTADOS GRUPO ${groupId}`;
+    const titleText = isFinals ? 'RESULTADOS FINALES' : ``;
 
     // Estilos dinámicos inyectados
     const tableStyle = `background-color: ${s.tableBg}; border-radius: ${s.tableRadius}px; box-shadow: 0 10px 25px rgba(0,0,0,0.5); border: 1px solid rgba(255,255,255,0.1);`;
